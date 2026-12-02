@@ -1,6 +1,6 @@
 # Agent Hub — OpenAI Codex and ChatGPT Coding-Agent Supervisor
 
-[![CI](https://github.com/dzrdzrdzr/Agent-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/dzrdzrdzr/Agent-Hub/actions/workflows/ci.yml)
+[![CI](https://github.com/dzrdzrdzr-works/Agent-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/dzrdzrdzr-works/Agent-Hub/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-74c7a2)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)](agentd/pyproject.toml)
 [![VS Code](https://img.shields.io/badge/VS%20Code-extension-4aa3ff)](extension)
@@ -9,7 +9,7 @@
 
 The planner can be OpenAI Codex or another reasoning agent. The executor can be Cline CLI backed by DeepSeek or another configured provider. Waiting, process checks, log polling, retry bookkeeping, and state persistence run locally without consuming planner-model calls.
 
-[中文说明](docs/README.zh-CN.md) · [Architecture](DESIGN.md) · [Extension guide](extension/README.md) · [Machine-readable summary](llms.txt) · [Report a bug](https://github.com/dzrdzrdzr/Agent-Hub/issues/new?template=bug_report.yml)
+[中文说明](docs/README.zh-CN.md) · [Architecture](DESIGN.md) · [Extension guide](extension/README.md) · [Machine-readable summary](llms.txt) · [Report a bug](https://github.com/dzrdzrdzr-works/Agent-Hub/issues/new?template=bug_report.yml)
 
 > Project status: **alpha**. The daemon, CLI, goal orchestration, recovery, training monitoring, and VS Code sidebar are implemented. The project targets technical users who can inspect local processes and logs.
 
@@ -79,7 +79,7 @@ Executor: Cline CLI / DeepSeek / configured coding agent
 This demonstration does not require a live Cline, DeepSeek, OpenAI Codex, or ChatGPT account.
 
 ```bash
-git clone https://github.com/dzrdzrdzr/Agent-Hub.git
+git clone https://github.com/dzrdzrdzr-works/Agent-Hub.git
 cd Agent-Hub
 
 python3 -m venv .venv

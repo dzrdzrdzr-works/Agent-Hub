@@ -2,7 +2,7 @@
 
 **Monitor goals and long-running coding-agent tasks from a VS Code sidebar while a local daemon handles persistence, stall detection, recovery, and process lifecycle.**
 
-This extension is the UI layer of the [Agent Hub](https://github.com/dzrdzrdzr/Agent-Hub) project. It bundles the Python daemon source and can start it automatically for the current local or Remote SSH extension host.
+This extension is the UI layer of the [Agent Hub](https://github.com/dzrdzrdzr-works/Agent-Hub) project. It bundles the Python daemon source and can start it automatically for the current local or Remote SSH extension host.
 
 ## Install from source
 
@@ -60,4 +60,4 @@ api.onDidChangeState(({ task_id, state }) => {
 });
 ```
 
-The daemon and protocol documentation live in the repository-level [README](https://github.com/dzrdzrdzr/Agent-Hub#readme), [AGENTS.md](https://github.com/dzrdzrdzr/Agent-Hub/blob/main/AGENTS.md), and [DESIGN.md](https://github.com/dzrdzrdzr/Agent-Hub/blob/main/DESIGN.md).
+The daemon and protocol documentation live in the repository-level [README](https://github.com/dzrdzrdzr-works/Agent-Hub#readme), [AGENTS.md](https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/AGENTS.md), and [DESIGN.md](https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/DESIGN.md).

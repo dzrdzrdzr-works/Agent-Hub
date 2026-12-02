@@ -1,6 +1,6 @@
 # Agent Hub：OpenAI Codex / ChatGPT 编程 Agent 监督系统
 
-[![CI](https://github.com/dzrdzrdzr/Agent-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/dzrdzrdzr/Agent-Hub/actions/workflows/ci.yml)
+[![CI](https://github.com/dzrdzrdzr-works/Agent-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/dzrdzrdzr-works/Agent-Hub/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-74c7a2)](../LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)](../agentd/pyproject.toml)
 
@@ -8,7 +8,7 @@
 
 规划者可以是 OpenAI Codex 或其他推理 Agent；执行者可以是使用 DeepSeek 等模型的 Cline CLI。等待、PID 检查、日志监控、重试和状态保存均由本地程序完成，不需要规划模型持续消耗 Token。
 
-[English](../README.md) · [架构设计](../DESIGN.md) · [VS Code 扩展](../extension/README.md) · [机器可读摘要](../llms.txt) · [提交问题](https://github.com/dzrdzrdzr/Agent-Hub/issues/new?template=bug_report.yml)
+[English](../README.md) · [架构设计](../DESIGN.md) · [VS Code 扩展](../extension/README.md) · [机器可读摘要](../llms.txt) · [提交问题](https://github.com/dzrdzrdzr-works/Agent-Hub/issues/new?template=bug_report.yml)
 
 > 当前状态：**Alpha**。守护进程、CLI、Goal 编排、恢复机制、训练监控和 VS Code 侧边栏已经实现，但仍主要面向能够检查本地进程与日志的技术用户。
 
@@ -78,7 +78,7 @@ Agent Hub 把这些机械工作交给本地守护进程：
 不需要真实 Cline、DeepSeek、OpenAI Codex 或 ChatGPT 账户：
 
 ```bash
-git clone https://github.com/dzrdzrdzr/Agent-Hub.git
+git clone https://github.com/dzrdzrdzr-works/Agent-Hub.git
 cd Agent-Hub
 
 python3 -m venv .venv

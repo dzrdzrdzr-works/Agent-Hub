@@ -1,7 +1,7 @@
 # Agent Hub daemon package
 
 This directory contains the installable Python daemon and CLI for the
-[Agent Hub](https://github.com/dzrdzrdzr/Agent-Hub) project.
+[Agent Hub](https://github.com/dzrdzrdzr-works/Agent-Hub) project.
 
 From the repository root:
 

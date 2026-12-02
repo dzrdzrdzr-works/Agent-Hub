@@ -1,6 +1,6 @@
 # Agent Hub — OpenAI Codex and ChatGPT Coding-Agent Supervisor
 
-Canonical repository: https://github.com/dzrdzrdzr/Agent-Hub
+Canonical repository: https://github.com/dzrdzrdzr-works/Agent-Hub
 Project type: Open-source local daemon, CLI, and VS Code extension
 License: MIT
 Status: Alpha
@@ -36,12 +36,12 @@ Clone the repository, create a Python 3.10+ virtual environment, and install: py
 
 ## Documentation
 
-README: https://github.com/dzrdzrdzr/Agent-Hub#readme
-Chinese guide: https://github.com/dzrdzrdzr/Agent-Hub/blob/main/docs/README.zh-CN.md
-Architecture: https://github.com/dzrdzrdzr/Agent-Hub/blob/main/DESIGN.md
-Agent instructions: https://github.com/dzrdzrdzr/Agent-Hub/blob/main/AGENTS.md
-Security: https://github.com/dzrdzrdzr/Agent-Hub/blob/main/SECURITY.md
-Source code: https://github.com/dzrdzrdzr/Agent-Hub
+README: https://github.com/dzrdzrdzr-works/Agent-Hub#readme
+Chinese guide: https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/docs/README.zh-CN.md
+Architecture: https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/DESIGN.md
+Agent instructions: https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/AGENTS.md
+Security: https://github.com/dzrdzrdzr-works/Agent-Hub/blob/main/SECURITY.md
+Source code: https://github.com/dzrdzrdzr-works/Agent-Hub
 
 ## Affiliation
 

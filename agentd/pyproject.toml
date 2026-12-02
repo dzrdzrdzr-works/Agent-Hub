@@ -57,10 +57,10 @@ agent-hub = "agent_hub.cli:main"
 agent-hub-daemon = "agent_hub.main:run"
 
 [project.urls]
-Homepage = "https://github.com/dzrdzrdzr/Agent-Hub"
-Repository = "https://github.com/dzrdzrdzr/Agent-Hub"
-Documentation = "https://github.com/dzrdzrdzr/Agent-Hub#readme"
-Issues = "https://github.com/dzrdzrdzr/Agent-Hub/issues"
+Homepage = "https://github.com/dzrdzrdzr-works/Agent-Hub"
+Repository = "https://github.com/dzrdzrdzr-works/Agent-Hub"
+Documentation = "https://github.com/dzrdzrdzr-works/Agent-Hub#readme"
+Issues = "https://github.com/dzrdzrdzr-works/Agent-Hub/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
